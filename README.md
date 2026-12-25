@@ -4,6 +4,7 @@
 
 **Project name:** Signal & Noise
 
+**Slideshow:** [Github](https://github.com/The-JamK/NASA-Hackathon-2026-Project-Earth/blob/main/NASA%20Hackathon%20Presentation.pptx) & [Slides](https://docs.google.com/presentation/d/1bhz6qwuGJNVL8ErsYnhH7Y8ZEHSUF_9Qcq6gyenIJyE/edit?usp=sharing)
 
 **Summary:**
 
